@@ -12,5 +12,21 @@ namespace proypr02
         {
             return n * n;
         }
+
+        public static double cuadrado(double num)
+        {
+            return num * num;
+        }
+
+        public static double raizCubica(double num)
+        {
+            return Math.Pow(num,(1/3.0));
+        }
+
+        public static double raizQuinta(double num)
+        {
+            return Math.Pow(num, (1 / 5.0));
+        }
+
     }
 }
