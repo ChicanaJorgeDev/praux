@@ -49,6 +49,11 @@ namespace proypr02
             double indice = temp * 0.5 + ruido * 0.5;
 
             Console.WriteLine($"El indice es:{indice:F2}");
+
+            Console.WriteLine("Ingrese nro:");
+            double n = double.Parse(Console.ReadLine());
+            double rc = Class1.raizCubica(n);
+            Console.WriteLine($"La raiz cubica es:{rc:F2}");
             Console.ReadKey();
         }
     }
