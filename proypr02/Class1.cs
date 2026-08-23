@@ -6,8 +6,13 @@ using System.Threading.Tasks;
 
 namespace proypr02
 {
- public class Class1
+    public class Class1
     {
+        public double cuadrado(double n)
+        {
+            return n * n;
+        }
+
         public static double cuadrado(double num)
         {
             return num * num;
