@@ -8,7 +8,15 @@ namespace proypr02
 {
  public class Class1
     {
+        public static double cuadrado(double num)
+        {
+            return num * num;
+        }
 
+        public static double raizCubica(double num)
+        {
+            return Math.Pow(num,(1/3.0));
+        }
 
     }
 }
