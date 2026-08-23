@@ -22,6 +22,7 @@ namespace proypr02
             Console.ReadKey();
             */
 
+            /*
             double h, m, s;
 
             Console.WriteLine("Horas:");
@@ -35,6 +36,19 @@ namespace proypr02
 
             s = h * 3600 + m * 60 + s ;
             Console.WriteLine($"El total de segundos es:{s:N2}");
+            Console.ReadKey();
+            */
+            double temp, ruido;
+
+            Console.WriteLine("Temperatura:");
+            temp = double.Parse(Console.ReadLine());
+
+            Console.WriteLine("Ruido:");
+            ruido = double.Parse(Console.ReadLine());
+
+            double indice = temp * 0.5 + ruido * 0.5;
+
+            Console.WriteLine($"El indice es:{indice:F2}");
             Console.ReadKey();
         }
     }
