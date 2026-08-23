@@ -1,0 +1,44 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Compilación
+[Bb]in/
+[Oo]bj/
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+
+# Logs
+*.log
+
+# Archivos temporales
+*.tmp
+*.temp
+
+# Test results
+TestResults/
+*.trx
+
+# JetBrains Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de publicación
+publish/
+PublishProfiles/
+
+# Secrets / configuración local
+appsettings.Development.json
+appsettings.Local.json
