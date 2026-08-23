@@ -18,5 +18,10 @@ namespace proypr02
             return Math.Pow(num,(1/3.0));
         }
 
+        public static double raizQuinta(double num)
+        {
+            return Math.Pow(num, (1 / 5.0));
+        }
+
     }
 }
